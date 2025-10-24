@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cuadro Informativo - Energías Renovables Inteligentes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #000000, #003366);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(0, 51, 102, 0.3);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-shadow: 2px 2px #000;
+    }
+
+    .info-box {
+      background-color: rgba(255, 255, 255, 0.08);
+      margin: 2rem auto;
+      width: 90%;
+      max-width: 850px;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 0 12px rgba(0, 170, 255, 0.3);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    th {
+      background-color: rgba(0, 170, 255, 0.2);
+      font-size: 1.2rem;
+    }
+
+    td {
+      font-size: 1rem;
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: white;
+      color: #003366;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: #00aaff;
+      color: white;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.5);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        padding: 0.8rem;
+        font-size: 0.95rem;
+      }
+
+      .navigation-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .navigation-buttons a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cuadro Informativo: Energías Renovables Inteligentes</h1>
+  </header>
+
+  <div class="info-box">
+    <table>
+      <tr>
+        <th>Aspecto</th>
+        <th>Descripción</th>
+      </tr>
+      <tr>
+        <td>Definición</td>
+        <td>Sistemas energéticos que combinan fuentes renovables (solar, eólica, hidráulica, geotérmica) con tecnologías digitales como sensores, IA y redes inteligentes para optimizar su funcionamiento.</td>
+      </tr>
+      <tr>
+        <td>Usuarios</td>
+        <td>Hogares, industrias, gobiernos, comunidades rurales, empresas tecnológicas y operadores de redes eléctricas inteligentes.</td>
+      </tr>
+      <tr>
+        <td>Finalidad</td>
+        <td>Reducir emisiones de carbono, mejorar la eficiencia energética, descentralizar la generación eléctrica y empoderar a los usuarios con control y monitoreo en tiempo real.</td>
+      </tr>
+      <tr>
+        <td>Ejemplos de aplicaciones</td>
+        <td>Paneles solares con seguimiento solar automático, turbinas eólicas con control adaptativo, baterías inteligentes, microredes comunitarias, edificios autosuficientes y estaciones de carga para vehículos eléctricos.</td>
+      </tr>
+      <tr>
+        <td>Principio rector</td>
+        <td>Sostenibilidad, eficiencia, autonomía energética, equidad en el acceso, y uso ético de datos energéticos mediante plataformas abiertas y seguras.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="navigation-buttons">
+    <a href="pagina2.html">Atrás</a>
+    <a href="formulario.html">Siguiente</a>
+  </div>
+
+  <footer>
+    &copy; 2025 Plataforma Educativa de Energías Renovables | Diseñado por jefferson Alexander sección 2-1
+  </footer>
+</body>
+</html>
